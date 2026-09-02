@@ -12,7 +12,7 @@
 <td width="60%" valign="top">
 
 ### 🚀 Quick Facts
-- 🎯 **10 years** in IT | **5 years** Pega specialist
+- 🎯 **11 years** in IT | **5 years** Pega specialist
 - 🏦 Led projects at **Mercedes-Benz, Bradesco**
 - 🎓 **MBA, Pega CSSA, Pega PCSA, AWS SAA**
 - 💻 Tech Lead crafting digital solutions
