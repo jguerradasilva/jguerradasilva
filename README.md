@@ -54,7 +54,6 @@ Explore the repositories below for examples involving Pega components, AI integr
 
 | Project | What it demonstrates |
 |---|---|
-| [JERF](https://github.com/jguerradasilva/JERF) | Bilingual React portfolio, pre-rendering, SEO, Vercel, and content architecture |
 | [Constellation DX Components](https://github.com/jguerradasilva/ConstellationDXComponentsPegaPlatform) | Pega Constellation extensions with React and TypeScript |
 | [Lumina](https://github.com/jguerradasilva/lumina) | Angular application focused on accessibility, productivity, and inclusive design |
 | [Users OpenAPI & WireMock Demo](https://github.com/jguerradasilva/users-openapi-wiremock-demo) | Java, Spring Boot, OpenAPI, H2, and contract-focused testing |
