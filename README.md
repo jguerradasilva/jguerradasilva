@@ -50,6 +50,17 @@ I am a Tech Lead and Pega Solutions Architect focused on enterprise platforms fo
 
 Explore the repositories below for examples involving Pega components, AI integrations, front-end applications, APIs, and accessibility-focused products.
 
+## 📌 Featured Repositories
+
+| Project | What it demonstrates |
+|---|---|
+| [JERF](https://github.com/jguerradasilva/JERF) | Bilingual React portfolio, pre-rendering, SEO, Vercel, and content architecture |
+| [Constellation DX Components](https://github.com/jguerradasilva/ConstellationDXComponentsPegaPlatform) | Pega Constellation extensions with React and TypeScript |
+| [Lumina](https://github.com/jguerradasilva/lumina) | Angular application focused on accessibility, productivity, and inclusive design |
+| [Users OpenAPI & WireMock Demo](https://github.com/jguerradasilva/users-openapi-wiremock-demo) | Java, Spring Boot, OpenAPI, H2, and contract-focused testing |
+| [AI Anki Card Creator](https://github.com/jguerradasilva/AIAnkiCardCreator) | Gemini API integration and product-oriented Anki automation |
+| [Draw and Write, Jade](https://github.com/jguerradasilva/draw_write_jade_app) | Android, Kotlin, Jetpack Compose, and child-friendly UX |
+
 ## 🤝 Connect
 
 - LinkedIn: [jguerradasilva](https://www.linkedin.com/in/jguerradasilva/)
