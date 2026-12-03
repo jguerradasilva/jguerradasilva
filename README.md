@@ -1,43 +1,70 @@
 <div align="center">
 
-# Hey 👋, I'm Jerf
+# 👋 Hi, I’m Jerfeson Guerra
 
-**Tech Lead & Pega Solutions Architect**  
-*Enterprise Solution Architect specializing in designing and leading scalable, regulated digital platforms for banking and insurance.⚡*
+### Tech Lead & Pega Solutions Architect
+
+[![Pega](https://img.shields.io/badge/Pega-Platform-0057A7?style=flat-square)](https://www.pega.com/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+
+*Enterprise solution architect designing scalable, regulated, and AI-ready digital platforms.*
+
+[About](#-about) • [Expertise](#-expertise) • [Technology](#-technology-stack) • [Contact](#-contact)
 
 </div>
 
-<table align="center">
-<tr>
-<td width="60%" valign="top">
+---
 
-### 🚀 Quick Facts
-- 🎯 **11 years** in IT | **5 years** Pega specialist
-- 🏦 Led projects at **Mercedes-Benz, Bradesco**
-- 🎓 **MBA, Pega CSSA, Pega PCSA, AWS SAA**
-- 💻 Tech Lead crafting digital solutions
-- 🌐 Fluent in English
+## 📖 About
 
-### 💻 Stack
-![Pega Platform](https://img.shields.io/badge/Pega_Platform-0057A7?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgMkw0IDhWMTZMMTIgMjJMMjAgMTZWOEwxMiAyWiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+I am a Tech Lead and Pega Solutions Architect focused on enterprise platforms for banking and insurance. My work combines architecture, low-code engineering, cloud services, and modern front-end practices to deliver reliable digital experiences.
 
-### 📫 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jguerradasilva)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jerf.guerra@gmail.com)
+## ✨ Expertise
 
-</td>
-<td width="40%" align="center">
+- 🎯 11+ years in information technology and 5+ years specializing in Pega
+- 🏦 Experience delivering solutions for organizations including Mercedes-Benz and Bradesco
+- 🧩 Enterprise architecture, workflow automation, and integration design
+- ☁️ Cloud-ready applications and AWS-oriented delivery
+- 👥 Technical leadership and solution design for regulated environments
 
-<img src="saitama-one-punch-man.gif" width="200"/>
+## 🛠️ Technology Stack
 
-*"One punch is all I need"* 🥊
+| Area | Technologies |
+|---|---|
+| Low-code platforms | Pega Platform, Constellation |
+| Backend | Java, REST APIs, integration patterns |
+| Frontend | React, TypeScript, JavaScript |
+| Cloud | AWS |
+| Architecture | Enterprise architecture, scalable workflows, AI-ready solutions |
 
-</td>
-</tr>
-</table>
+## 📚 Certifications and Education
 
+- MBA
+- Pega CSSA
+- Pega PCSA
+- AWS Solutions Architect Associate
 
+## 📁 Featured Work
+
+Explore the repositories below for examples involving Pega components, AI integrations, front-end applications, APIs, and accessibility-focused products.
+
+## 🤝 Connect
+
+- LinkedIn: [jguerradasilva](https://www.linkedin.com/in/jguerradasilva/)
+- GitHub: [@jguerradasilva](https://github.com/jguerradasilva)
+- Email: [jerf.guerra@gmail.com](mailto:jerf.guerra@gmail.com)
+
+## 📊 Profile Status
+
+![Focus](https://img.shields.io/badge/Focus-Enterprise%20Architecture-blue?style=flat-square)
+![Open to collaborate](https://img.shields.io/badge/Open%20to-Collaboration-success?style=flat-square)
+
+<div align="center">
+
+<img src="saitama-one-punch-man.gif" width="180" alt="Saitama animation"/>
+
+### ⭐ Explore my projects and feel free to connect!
+
+</div>
